@@ -1,0 +1,8 @@
+{
+  "scope": "64 项命名计数器，重复注册复用编号，拒绝负增量和溢出。单线程使用。",
+  "domain": "距 i64 上限 0 到 15 和增量 −1 至 14，检查失败不回绕。",
+  "mutant": [
+    "    if i < 0 || i >= m.n || delta < 0 || delta > 9223372036854775807 - m.counts[i] { return false; }",
+    "    if i < 0 || i >= m.n || delta < 0 || delta >= 9223372036854775807 - m.counts[i] { return false; }"
+  ]
+}
