@@ -1,0 +1,10 @@
+package {
+    name = "observe_metrics"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "observe_metrics.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
